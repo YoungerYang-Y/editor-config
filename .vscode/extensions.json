@@ -1,0 +1,26 @@
+{
+  "recommendations": [
+    // ----- 代码质量与格式化 -----
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "editorconfig.editorconfig",
+    "streetsidesoftware.code-spell-checker",
+    "usernamehw.errorlens",
+    // ----- Git -----
+    "mhutchie.git-graph",
+    "eamodio.gitlens",
+    // ----- 前端 -----
+    "vue.volar",
+    "bradlc.vscode-tailwindcss",
+    // ----- Java -----
+    "vscjava.vscode-java-pack",
+    // ----- 国际化 -----
+    "lokalise.i18n-ally",
+    // ----- 文件图标与视觉 -----
+    "file-icons.file-icons",
+    // ----- 远程开发 -----
+    "ms-vscode-remote.remote-ssh",
+    // ----- Markdown / 文档 -----
+    "bierner.markdown-mermaid"
+  ]
+}
