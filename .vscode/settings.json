@@ -6,21 +6,23 @@
   "editor.fontSize": 14,
   "editor.lineHeight": 1.6,
   "editor.fontLigatures": true,
-
   // =============================================
   //  编辑器 · 缩进
   // =============================================
   "editor.tabSize": 2,
   "editor.insertSpaces": true,
   "editor.detectIndentation": false,
-
   // =============================================
   //  编辑器 · 显示与导航
   // =============================================
   "editor.renderWhitespace": "boundary",
-  "editor.minimap.enabled": false,
+  "editor.minimap.enabled": true,
+  "editor.minimap.autohide": true,
   "editor.wordWrap": "on",
-  "editor.rulers": [80, 120],
+  "editor.rulers": [
+    80,
+    120
+  ],
   "editor.bracketPairColorization.enabled": true,
   "editor.guides.bracketPairs": "active",
   "editor.stickyScroll.enabled": true,
@@ -28,7 +30,6 @@
   "editor.unicodeHighlight.ambiguousCharacters": true,
   "editor.accessibilitySupport": "off",
   "breadcrumbs.enabled": true,
-
   // =============================================
   //  编辑器 · 光标与滚动
   // =============================================
@@ -37,7 +38,6 @@
   "editor.smoothScrolling": true,
   "editor.mouseWheelScrollSensitivity": 1,
   "editor.fastScrollSensitivity": 5,
-
   // =============================================
   //  编辑器 · 智能提示与补全
   // =============================================
@@ -46,7 +46,6 @@
   "editor.quickSuggestions": {
     "strings": "on"
   },
-
   // =============================================
   //  编辑器 · 保存时格式化与代码动作
   // =============================================
@@ -56,7 +55,6 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit"
   },
-
   // =============================================
   //  文件 · 卫生与编码
   // =============================================
@@ -66,7 +64,6 @@
   "files.eol": "\n",
   "files.encoding": "utf8",
   "files.autoSave": "onFocusChange",
-
   // =============================================
   //  文件 · 资源管理器排除
   // =============================================
@@ -80,7 +77,6 @@
     "**/.idea": true,
     "**/Thumbs.db": true
   },
-
   // =============================================
   //  文件 · 监视排除（性能优化）
   // =============================================
@@ -94,7 +90,6 @@
     "**/__pycache__/**": true,
     "**/target/**": true
   },
-
   // =============================================
   //  搜索
   // =============================================
@@ -112,14 +107,51 @@
     "**/yarn.lock": true,
     "**/pnpm-lock.yaml": true
   },
-
   // =============================================
   //  Git
   // =============================================
   "git.autofetch": true,
   "git.confirmSync": false,
   "git.enableSmartCommit": false,
-
+  // =============================================
+  //  拼写检查（Code Spell Checker）
+  // =============================================
+  "cSpell.userWords": [
+    "AOSP",
+    "Buildx",
+    "codehaus",
+    "contentlayer",
+    "diffplug",
+    "Dubbo",
+    "healthcheck",
+    "hutool",
+    "jacoco",
+    "mapstruct",
+    "mvnw",
+    "Mybatis",
+    "NACOS",
+    "projectlombok",
+    "qiankun",
+    "Qube",
+    "sonarsource",
+    "springframework",
+    "tibdex",
+    "unplugin",
+    "VITE",
+    "vueuse"
+  ],
+  // =============================================
+  //  国际化（i18n-ally）
+  // =============================================
+  "i18n-ally.displayLanguage": "zh-CN",
+  // =============================================
+  //  Vite
+  // =============================================
+  "vite.autoStart": false,
+  // =============================================
+  //  扩展 · Red Hat
+  // =============================================
+  "redhat.telemetry.enabled": true,
   // =============================================
   //  集成终端
   // =============================================
@@ -128,20 +160,21 @@
   "terminal.integrated.copyOnSelection": true,
   "terminal.integrated.cursorBlinking": true,
   "terminal.integrated.cursorStyle": "line",
-
   // =============================================
   //  Diff 编辑器
   // =============================================
   "diffEditor.ignoreTrimWhitespace": false,
   "diffEditor.renderSideBySide": true,
-
   // =============================================
   //  资源管理器
   // =============================================
   "explorer.confirmDelete": true,
   "explorer.confirmDragAndDrop": false,
   "explorer.compactFolders": false,
-
+  // =============================================
+  //  窗口
+  // =============================================
+  "window.commandCenter": true,
   // =============================================
   //  工作台
   // =============================================
@@ -149,7 +182,7 @@
   "workbench.editor.enablePreview": false,
   "workbench.list.smoothScrolling": true,
   "workbench.tree.indent": 16,
-
+  "workbench.iconTheme": "file-icons",
   // =============================================
   //  TypeScript / JavaScript
   // =============================================
@@ -159,7 +192,6 @@
   "javascript.preferences.importModuleSpecifier": "relative",
   "typescript.suggest.autoImports": true,
   "javascript.suggest.autoImports": true,
-
   // =============================================
   //  Emmet（HTML/CSS 快速编写）
   // =============================================
@@ -168,7 +200,6 @@
     "vue-html": "html",
     "javascript": "javascriptreact"
   },
-
   // =============================================
   //  语言专属格式化覆盖
   // =============================================
@@ -194,5 +225,9 @@
   "[go]": {
     "editor.tabSize": 4,
     "editor.insertSpaces": false
-  }
+  },
+  // =============================================
+  //  Cursor
+  // =============================================
+  "cursor.general.disableHttp2": true
 }
